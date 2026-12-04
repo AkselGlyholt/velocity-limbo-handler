@@ -122,3 +122,11 @@ Check `CONTRIBUTING.md` for details.
 ## 📖 License
 
 Licensed under **MIT**, free to use, modify, and distribute, including in closed-source projects. See [LICENSE](LICENSE) for details.
+
+---
+
+<p align="center">
+  <a href="https://realisticnode.com/vlh" target="_blank" rel="noopener noreferrer">
+    <img src="https://media.discordapp.net/attachments/1577886477021487116/1577887208931852329/VLH.png?ex=6b12da3a&is=6b1188ba&hm=b35b635540a84e0ed275fa1d0cc03d97096bc979da3cb9610f06e83675fee5b9&format=webp&quality=lossless" alt="RealisticNode – VLH affiliate" width="100%">
+  </a>
+</p>
